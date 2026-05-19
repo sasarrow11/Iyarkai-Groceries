@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iyarkai Organic Stores • Cart</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html" aria-label="Iyarkai Organic Stores Home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" width="28" height="28"><path d="M10 34 C10 34, 8 20, 18 12 C26 6, 36 8, 36 8 C36 8, 38 18, 32 26 C26 34, 14 36, 10 34Z" stroke="#4B7A2B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M10 34 C14 28, 22 18, 36 8" stroke="#4B7A2B" stroke-width="2.2" stroke-linecap="round" fill="none"/><path d="M23 21 C19 19, 15 20, 13 23" stroke="#4B7A2B" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg></span>
+          <span class="brand-name">
+            <span class="brand-iyarkai">Iyarkai</span>
+            <span class="brand-org">Organic</span>
+          </span>
+        </a>
+
+        <div class="nav-center">
+          <a class="nav-link" href="index.html" data-i18n="nav_home">Home</a>
+          <a class="nav-link" href="about.html" data-i18n="nav_about">About</a>
+          <a class="nav-link" href="category.html?cat=fruits-vegetables" data-i18n="nav_categories">Categories</a>
+        </div>
+
+        <div class="nav-right">
+          <a class="nav-link" href="#" aria-label="Login">
+            <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+            <span data-i18n="nav_login">Login</span>
+          </a>
+          <a class="nav-link nav-cart is-active" href="cart.html" aria-label="Cart">
+            <span class="cart-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6.2 6.5h15l-1.6 8.2a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.6L4.5 3.5H2.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.2 20a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2ZM17.2 20a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2Z" fill="currentColor"/></svg></span>
+            <span data-i18n="nav_cart">Cart</span>
+            <span class="cart-badge" data-cart-count aria-label="Cart item count">0</span>
+          </a>
+        </div>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-links" data-nav-links>
+          <a class="nav-link" href="index.html" data-i18n="nav_home">Home</a>
+          <a class="nav-link" href="about.html" data-i18n="nav_about">About</a>
+          <a class="nav-link" href="category.html?cat=fruits-vegetables" data-i18n="nav_categories">Categories</a>
+          <a class="nav-link" href="#" data-i18n="nav_login">Login</a>
+          <a class="nav-link nav-cart is-active" href="cart.html"><span data-i18n="nav_cart">Cart</span> <span class="cart-badge" data-cart-count>0</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-head section-tight">
+        <div class="container reveal">
+          <h1 class="page-title" data-i18n="cart_title">Your Cart</h1>
+          <p class="page-subtitle" data-i18n="cart_subtitle">Review your items before checkout.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container cart-layout">
+          <div class="cart-panel reveal">
+            <div class="cart-table-head">
+              <span data-i18n="cart_col_item">Item</span>
+              <span class="right" data-i18n="cart_col_price">Price</span>
+              <span class="center" data-i18n="cart_col_qty">Qty</span>
+              <span class="right" data-i18n="cart_col_total">Total</span>
+              <span class="center" data-i18n="cart_col_remove">Remove</span>
+            </div>
+
+            <div class="cart-items" data-cart-items aria-live="polite"></div>
+
+            <div class="cart-empty" data-cart-empty hidden>
+              <h2 class="cart-empty-title" data-i18n="cart_empty_title">Your cart is empty</h2>
+              <p class="cart-empty-subtitle" data-i18n="cart_empty_sub">Add something fresh and it will show up here.</p>
+              <a class="btn btn-primary" href="index.html" data-i18n="cart_browse">Browse categories</a>
+            </div>
+          </div>
+
+          <aside class="cart-summary reveal">
+            <h2 class="summary-title" data-i18n="cart_summary_title">Order Summary</h2>
+            <div class="summary-row">
+              <span data-i18n="cart_subtotal">Subtotal</span>
+              <span data-summary-subtotal>₹0</span>
+            </div>
+            <div class="summary-row">
+              <span data-i18n="cart_shipping">Shipping</span>
+              <span class="muted" data-i18n="cart_shipping_note">Calculated at checkout</span>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-row summary-total">
+              <span data-i18n="cart_total">Total</span>
+              <span data-summary-total>₹0</span>
+            </div>
+            <button class="btn btn-primary btn-full" type="button" data-checkout data-i18n="cart_checkout">Checkout</button>
+            <p class="tiny muted"></p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="container footer-top-inner">
+          <div class="footer-brand-col">
+            <a class="brand footer-brand" href="index.html">
+              <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" width="28" height="28"><path d="M10 34 C10 34, 8 20, 18 12 C26 6, 36 8, 36 8 C36 8, 38 18, 32 26 C26 34, 14 36, 10 34Z" stroke="#4B7A2B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M10 34 C14 28, 22 18, 36 8" stroke="#4B7A2B" stroke-width="2.2" stroke-linecap="round" fill="none"/><path d="M23 21 C19 19, 15 20, 13 23" stroke="#4B7A2B" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg></span>
+              <span class="brand-name"><span class="brand-iyarkai">Iyarkai</span><span class="brand-org">Organic</span></span>
+            </a>
+            <p class="footer-tagline" data-i18n="footer_tagline">Pure. Natural. Delivered fresh to your door across Chennai.</p>
+          </div>
+          <div class="footer-nav-col"><h5 class="footer-col-title" data-i18n="footer_quick_links">Quick Links</h5><ul class="footer-nav-list"><li><a href="index.html" data-i18n="footer_home">Home</a></li><li><a href="about.html" data-i18n="footer_about">About Us</a></li><li><a href="category.html?cat=fruits-vegetables" data-i18n="footer_cats">Categories</a></li><li><a href="cart.html" data-i18n="footer_cart">Cart</a></li></ul></div>
+          <div class="footer-nav-col"><h5 class="footer-col-title" data-i18n="footer_categories">Categories</h5><ul class="footer-nav-list"><li><a href="category.html?cat=fruits-vegetables" data-i18n="footer_fv">Fruits &amp; Vegetables</a></li><li><a href="category.html?cat=grocery" data-i18n="footer_grocery">Grocery &amp; More</a></li><li><a href="category.html?cat=snacks-drinks" data-i18n="footer_snacks">Snacks &amp; Drinks</a></li><li><a href="category.html?cat=household" data-i18n="footer_household">Household Essentials</a></li><li><a href="category.html?cat=grooming" data-i18n="footer_grooming">Grooming &amp; Hygiene</a></li></ul></div>
+          <div class="footer-nav-col"><h5 class="footer-col-title" data-i18n="footer_contact">Contact Us</h5><ul class="footer-nav-list footer-contact"><li><span>📍</span> Mylapore, Chennai</li><li><span>📞</span> +91 98765 43210</li><li><span>✉️</span> hello@iyarkai.in</li><li><span>⏰</span> 7 AM – 10 PM, Daily</li></ul></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><div class="container footer-bottom-inner"><p>© <span data-year></span> <span data-i18n="footer_copyright">Iyarkai Organic Stores. All rights reserved.</span></p><div class="footer-bottom-links"><a href="#" data-i18n="footer_privacy">Privacy Policy</a><a href="#" data-i18n="footer_terms">Terms of Use</a><a href="about.html" data-i18n="footer_aboutus">About Us</a></div></div></div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
